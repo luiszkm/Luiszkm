@@ -1,52 +1,48 @@
-## Hello!I'm Luis Soares :wave:
-### About
-I'm a Full Stack developer since 2021 specializing in .NET technologies on the back-end and React on the front-end.
-My passion is creating innovative and scalable technology solutions that make a difference.
+## Hi, I'm Luis Soares 👋
 
-### Professional experience:
-Currently, I am focused on development using ASP.NET Core on the back-end,
-where I apply the best practices of TDD, DDD, clean architecture and clean code to create highly efficient and easy to maintain systems.
-In the user interface, I use React, Next.js and Tailwind CSS to deliver an attractive and responsive experience. Additionally,
-I have a strong commitment to effective front-end documentation, using Storybook to ensure code clarity and quality.
+Software Developer since 2021. I build **AI systems that run in production** — not just demos.
 
-I am always open to exciting new opportunities and enriching collaborations.
-If you are interested in discussing innovative projects or simply exchanging ideas about technology, feel free to connect with me.
+### What I Build
+At **Stoque**, I designed and developed **DocAI**, an end-to-end document processing platform that ingests documents, runs OCR, classifies them via multi-agent routing, and indexes them into downstream systems — currently processing **1M+ documents/month**.
 
+I work across the full lifecycle, from requirements to deployment: asynchronous processing architectures, workflow orchestration, and external system integrations.
 
-- :mortar_board: Graduation : Information System (5/8)
-- :mortar_board: My specilization : `ReactJs` and `.NET` 
-- :rocket: portfolio under construction (https://devsoares.com)
-### Current Stack
-- Main Language: `C#` , `.NET` `JavaScript`, `TypeScript`
-- project patterns: `DDD`, `Clean Arquiteture`, `Clean Code`, `TDD`
-- Back-End: `C#`, `SQL`, `ASP.NET CORE`, `.NET`, `EF Core`, `MediatR`
-- tests: `Unit`, `TDD`, `E2E`, `integration test`, `unit test`
-- Front-End: `ReactJs`, `Next`, `TailwindCss`, `styled-componetns`, `HTML5`,`CSS3`,
-- DevOps: `CI/CD (Continuous Integration/Continuous Deployment) with GitHub Actions`,  `Docker`, `Kubernetes`
-- Layout Desing: `Figma`
-- Tolls: `VsCode`, `Visual studio 2022` 
-- Version Controls: `Git & Github`
+Before that, I led legacy **ASP.NET WebForms** migrations to **React + ASP.NET Core**, along with CI/CD pipelines and process automation.
 
-### Contact 
-- 📫 Email: luiszkm@gmail.com
+### Engineering Philosophy
+- **AI-Native Development:** Applying **Context Engineering**, **Spec-Driven Development**, **Harness Engineering**, and **Cloud Agents** in daily engineering workflows.
+- **Pragmatic Architecture:** I use **DDD**, **TDD**, and **Clean Architecture** when they solve a real problem — not by ritual.
+- **Scale & Observability:** Building resilient, observable systems with **Kafka**, **RabbitMQ**, **Redis**, **Prometheus**, and **Grafana**.
 
-<p align="start">
+---
+
+### Tech Stack
+- **Applied AI:** Multi-Agent Routing, OCR, Workflow Orchestration, Context & Harness Engineering
+- **Back-End:** `C#` · `.NET / ASP.NET Core` · `Go` · `Node.js` · `EF Core` · `SQL Server`
+- **Front-End:** `Angular` · `React` · `Next.js` · `TypeScript` · `Tailwind CSS`
+- **Messaging & Observability:** `Kafka` · `RabbitMQ` · `Redis` · `Prometheus` · `Grafana`
+- **Cloud & DevOps:** `GCP (Associate Cloud Engineer)` · `Docker` · `Kubernetes` · `GitHub Actions`
+
+<p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=dotnet,cs,react,ts,nextjs,tailwind,git,kubernetes,docker" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,go,nodejs,ts,angular,react,nextjs,docker,kubernetes,gcp,kafka,redis,prometheus,grafana,githubactions,git" alt="Tech Stack Icons" />
   </a>
 </p>
-  
-  
+
+---
+
+### Let's Connect
+I write about **Applied AI** and **AI-assisted software engineering**. If you're working on similar challenges, feel free to reach out.
+
 <div>
-  <a href="https://www.instagram.com/luis_yoshi" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- 	<a href="https://www.twitch.tv/luiszkm" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>
-  <a href = "mailto:luiszkm@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/luis-soares-64b0a6227" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-  ![Snake animation](https://github.com/luiszkm/Luiszkm/blob/output/github-contribution-grid-snake.svg)
-
-
+  <a href="https://www.linkedin.com/in/luiszkm/" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:luiszkm@gmail.com">
+    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
 </div>
 
-  
+<br />
 
+![Snake animation](https://github.com/luiszkm/Luiszkm/blob/output/github-contribution-grid-snake.svg)
